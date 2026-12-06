@@ -107,7 +107,7 @@ Android 的内核模块安装长期存在几个问题：
 ### 设置
 
 - 主题设置：外观、圆角、强调色
-- 检查更新：从 GitHub Releases 检查最新版
+-检查更新：从GitHub Releases检查最新版
 - 关于：作者、致谢、版本信息
 
 ### 关于
@@ -117,28 +117,9 @@ Android 的内核模块安装长期存在几个问题：
 - 社区入口
 - 免责声明
 
-## 更新日志
+##更新日期
 
 [查看完整更新日志](CHANGELOG.md)
-
-## 应用内更新
-
-设置 → 通用 → 检查更新。
-
-流程：
-
-```text
-GitHub Releases API
-→ 读取 latest release
-→ 匹配 .apk
-→ 下载
-
-更新源：
-
-```text
-https://github.com/ltsnameio/rootfamiliar-Releases
-```
-
 ## 安全与隐私
 
 - 不读取与功能无关的个人数据
