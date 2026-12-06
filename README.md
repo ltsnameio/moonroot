@@ -32,10 +32,6 @@ Android 的内核模块安装长期存在几个问题：
 - 设备型号、内核、KMI、架构信息
 - 操作日志与历史记录
 - 诊断信息导出
-- 主题切换
-- GitHub Releases 应用内更新
-- 更新包 SHA-256 校验
-
 ### 当前版本不包含
 
 - 模块仓库（计划中）
@@ -132,9 +128,6 @@ GitHub Releases API
 → 读取 latest release
 → 匹配 .apk
 → 下载
-→ SHA-256 校验
-→ 系统安装器
-```
 
 更新源：
 
@@ -147,7 +140,6 @@ https://github.com/ltsnameio/rootfamiliar-Releases
 - 不读取与功能无关的个人数据
 - 设备信息仅在本机展示
 - 日志默认保存在本机
-- 更新包使用 SHA-256 校验
 - 不建议在陌生设备上安装来源不明的模块
 
 ## 常见问题
@@ -180,9 +172,6 @@ https://github.com/ltsnameio/rootfamiliar-Releases
 更新源    GitHub Releases
 授权      已关闭
 模块仓库  未实装
-刷机救援  未实装
-```
-
 ## 免责声明
 
 本工具涉及系统级操作。使用前请自行备份重要数据，确认机型和内核匹配。
