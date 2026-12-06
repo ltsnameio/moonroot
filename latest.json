@@ -1,8 +1,8 @@
 {
-  "versionCode": 454,
-  "versionName": "4.5.2",
-  "size": 4153252,
-  "sha256": "9954842b3c07a9f50780ce088d50687a6119d4b49a7940875f1f1a962d0e4047",
-  "apk": "https://github.com/ltsnameio/rootfamiliar-Releases/raw/main/installer/rootfamiliar-4.5.2-454.apk",
-  "notes": "4.5.2：检查更新改为仓库清单，删除动态壁纸按钮。"
+  "versionCode": 455,
+  "versionName": "4.5.3",
+  "size": 4153256,
+  "sha256": "5a94465c5da0d28bcfbad70cd60525a891d33fcd8daa0ba53c5e091d69e060f9",
+  "apk": "https://github.com/ltsnameio/rootfamiliar/raw/main/installer/rootfamiliar-4.5.3-455.apk",
+  "notes": "4.5.3：修复仓库改名后的更新地址，关闭关于页实际使用跳转，删除动态壁纸按钮。"
 }
