@@ -49,7 +49,7 @@ Android 的内核模块安装长期存在几个问题：
 
 ## 安装
 
-1. [下载 4.5.1 安装包](https://github.com/ltsnameio/rootfamiliar-Releases/raw/main/installer/rootfamiliar-4.5.1-453.apk)
+1. [下载 4.5.1 安装包](https://github.com/ltsnameio/rootfamiliar-Releases/raw/main/installer/rootfamiliar-4.5.2-454.apk)
 2. 安装并打开
 3. 按应用提示授权 Shizuku
 4. 在首页检查设备、管理器和内核模块状态
