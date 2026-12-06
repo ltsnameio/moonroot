@@ -1,8 +1,8 @@
 {
-  "versionCode": 456,
-  "versionName": "4.5.4",
-  "size": 4153292,
-  "sha256": "987bb1b807440f4e207ed9816edf19a27156476cf2cd0a8fce4709a8f1105e08",
-  "apk": "https://github.com/ltsnameio/rootfamiliar/raw/main/installer/rootfamiliar-4.5.4-456.apk",
-  "notes": "4.5.4：修复下载更新后无法启动安装器。"
+  "versionCode": 457,
+  "versionName": "4.5.5",
+  "size": 4169676,
+  "sha256": "047e2a0f97d21c4dd8902421159374f9fd5d3a3b30e703606cfb2c65ebc73cb0",
+  "apk": "https://github.com/ltsnameio/rootfamiliar/raw/main/installer/rootfamiliar-4.5.5-457.apk",
+  "notes": "4.5.5：加入液态玻璃/原生卡片两套布局切换、Material You 取色，检查更新文案改为“更新”。"
 }
