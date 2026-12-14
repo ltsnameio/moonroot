@@ -1,6 +1,4 @@
-# 根之使魔
-
-**Root Familiar** 是一个面向 Android 的 Shizuku 内核模块安装与设备状态管理工具。
+**根之使魔** 是一个面向 Android 的 Shizuku 内核模块安装与设备状态管理工具。
 
 > 本仓库只发布 APK 和更新说明，不包含源码。
 
