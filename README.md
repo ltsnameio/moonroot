@@ -44,7 +44,7 @@ Android 的内核模块安装长期存在几个问题：
 
 ## 更新说明
 
-当前最新版本：1.3（versionCode 113）
+当前最新版本：1.4（versionCode 114）
 
 [查看完整更新日志](CHANGELOG.md)
 ## 安全与隐私
@@ -79,7 +79,7 @@ Android 的内核模块安装长期存在几个问题：
 ## 项目状态
 
 ```text
-版本      1.3
+版本      1.4
 更新源    GitHub main / installer/
 授权      恢复
 模块仓库  未实装
