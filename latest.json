@@ -1,8 +1,8 @@
 {
-  "versionCode": 457,
-  "versionName": "4.5.5",
-  "size": 4169676,
-  "sha256": "047e2a0f97d21c4dd8902421159374f9fd5d3a3b30e703606cfb2c65ebc73cb0",
-  "apk": "https://github.com/ltsnameio/rootfamiliar/raw/main/installer/rootfamiliar-4.5.5-457.apk",
-  "notes": "4.5.5：加入液态玻璃/原生卡片两套布局切换、Material You 取色，检查更新文案改为“更新”。"
+  "versionCode": 113,
+  "versionName": "1.3",
+  "size": 3262684,
+  "sha256": "013ae870eae48661663dd18bffde94d75da7f56ae2984618db9bf120d3a7831d",
+  "apk": "https://raw.githubusercontent.com/ltsnameio/moonroot/main/installer/moonroot-1.3-113-release.apk",
+  "notes": "1.3：未适配内核状态改为显示禁用的“开始提权”按钮，并提示当前内核不在支持列表（0711 / 5657 / 3204）。"
 }
